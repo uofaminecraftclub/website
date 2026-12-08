@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMP Mods - University of Alberta Minecraft Club</title>
+  <meta name="description" content="Mods used within the University of Alberta Minecraft Club SMP server.">
+  <meta property="og:title" content="SMP Mods - University of Alberta Minecraft Club">
+  <meta property="og:description" content="Mods used within the University of Alberta Minecraft Club SMP server.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon & Touch Icon -->
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="images/webclip.png">
+
+  <!-- Google Font: PT Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-dark">
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <!-- Club Logo -->
+      <a href="index.html" class="nav-brand" title="University of Alberta Minecraft Club">
+        <img src="images/Minecraft_Club_Logo.png" alt="UofA Minecraft Club Logo">
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" role="navigation">
+        <a href="index.html" class="nav-link">Home</a>
+
+        <!-- Plugins / Mods Dropdown -->
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-toggle active" type="button" aria-haspopup="true">
+            Mods <span class="dropdown-icon">&#9662;</span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="smp_mods.html" class="active" aria-current="page">SMP Mods</a>
+            <a href="campus_plugins.html">Campus Plugins</a>
+          </div>
+        </div>
+
+        <a href="server-info.html" class="nav-link">Server Info</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+
+        <!-- Maps Dropdown -->
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-toggle" type="button" aria-haspopup="true">
+            Maps <span class="dropdown-icon">&#9662;</span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="https://smp7map.uofamc.ca/" target="_blank" rel="noopener">SMP</a>
+            <a href="https://campus.uofamc.ca/" target="_blank" rel="noopener">Creative</a>
+          </div>
+        </div>
+
+        <!-- Socials Dropdown -->
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-toggle" type="button" aria-haspopup="true">
+            Socials <span class="dropdown-icon">&#9662;</span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="https://www.twitch.tv/uofaminecraftclub" target="_blank" rel="noopener">Twitch</a>
+            <a href="https://www.instagram.com/university.of.alberta.mc.club/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+
+        <!-- Wiki External Link -->
+        <a href="https://uofa-minecraft-server.fandom.com/wiki/UofA_Minecraft_Club_Server_Wiki" target="_blank" rel="noopener" class="btn-wiki">Wiki</a>
+      </nav>
+
+      <!-- Discord Embed Widget -->
+      <div class="discord-widget-wrapper">
+        <a href="https://discord.gg/YsUspx5GPJ" target="_blank" rel="noopener" title="Join our Discord">
+          <iframe src="https://discord.com/widget?id=897908101741682710&theme=dark" width="280" height="60" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <h1 class="page-title">SMP Mods</h1>
+
+    <!-- Category: Player-Facing Mods -->
+    <details class="mod-category" open>
+      <summary class="mod-category-summary">
+        <span class="mod-category-title-group">
+          <span class="mod-category-title">Player-Facing Mods</span>
+          <span class="mod-category-count">32</span>
+        </span>
+        <span class="mod-category-chevron" aria-hidden="true">&#9662;</span>
+      </summary>
+
+      <!-- Table of Contents -->
+      <nav class="toc-box" aria-label="Player-Facing Mods Table of Contents">
+        <h2 class="toc-title">Table of Contents</h2>
+        <ul class="toc-grid">
+          <li class="toc-item"><a href="#AntiEndermanGrief">Anti Enderman Grief</a></li>
+          <li class="toc-item"><a href="#ArmorPoser">Armor Poser</a></li>
+          <!-- <li class="toc-item"><a href="#ArmorStatuesDatapack">Armor Statues Datapack</a></li> -->
+          <li class="toc-item"><a href="#BetterCraftables">Better Craftables</a></li>
+          <li class="toc-item"><a href="#ddeathlist">ddeathlist</a></li>
+          <li class="toc-item"><a href="#DiscordIntegration">Discord Integration</a></li>
+          <li class="toc-item"><a href="#EssentialCommands">Essential Commands</a></li>
+          <li class="toc-item"><a href="#Floodgate">Floodgate</a></li>
+          <li class="toc-item"><a href="#ForgivingVoid">Forgiving Void</a></li>
+          <li class="toc-item"><a href="#Geophilic">Geophilic</a></li>
+          <li class="toc-item"><a href="#Geyser">Geyser</a></li>
+          <li class="toc-item"><a href="#Image2Map">Image2Map</a></li>
+          <li class="toc-item"><a href="#JoinMessages">Individual Join Messages</a></li>
+          <!-- <li class="toc-item"><a href="#ItemRename">Item Rename</a></li> -->
+          <li class="toc-item"><a href="#JourneyMap">JourneyMap</a></li>
+          <li class="toc-item"><a href="#JustEnoughItemsJEI">Just Enough Items (JEI)</a></li>
+          <li class="toc-item"><a href="#JustMobHeads">Just Mob Heads</a></li>
+          <li class="toc-item"><a href="#JustPlayerHeads">Just Player Heads</a></li>
+          <li class="toc-item"><a href="#LeavesBeGone">Leaves Be Gone</a></li>
+          <!-- <li class="toc-item"><a href="#MiniBlocks">Mini Blocks</a></li> -->
+          <!-- <li class="toc-item"><a href="#MiniBlocksItemsEdition">Mini Blocks: Items Edition</a></li> -->
+          <li class="toc-item"><a href="#PatPatModPlugin">PatPat [Mod &amp; Plugin]</a></li>
+          <li class="toc-item"><a href="#RepurposedStructuresFabric">Repurposed Structures - Fabric</a></li>
+          <li class="toc-item"><a href="#RoughlyEnoughItemsREI">Roughly Enough Items (REI)</a></li>
+          <li class="toc-item"><a href="#ServerSleep">Server Sleep</a></li>
+          <li class="toc-item"><a href="#Servux">Servux</a></li>
+          <li class="toc-item"><a href="#SimpleVoiceChat">Simple Voice Chat</a></li>
+          <li class="toc-item"><a href="#Sit">Sit!</a></li>
+          <li class="toc-item"><a href="#Squaremap">Squaremap</a></li>
+          <li class="toc-item"><a href="#StyledChat">Styled Chat</a></li>
+          <li class="toc-item"><a href="#StyledNicknames">Styled Nicknames</a></li>
+          <li class="toc-item"><a href="#StyledPlayerList">Styled Player List</a></li>
+          <li class="toc-item"><a href="#TreasureEnchantsfromVillagers">Treasure Enchants from Villagers</a></li>
+          <li class="toc-item"><a href="#UniversalGraves">Universal Graves</a></li>
+          <li class="toc-item"><a href="#ViaFabric">ViaFabric</a></li>
+          <li class="toc-item"><a href="#ViaVersion">ViaVersion</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mod List -->
+      <section class="plugin-list">
+        <!-- Plugin: Anti Enderman Grief -->
+        <article id="AntiEndermanGrief" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Anti Enderman Grief</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/oggXYZsw" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Prevents enderman from griefing</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Armor Poser -->
+        <article id="ArmorPoser" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Armor Poser</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/PFwYNrHb" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>A mod that allows you to edit armor stands by shift right clicking them when the client side version is installed. You can find more details <a href="https://modrinth.com/mod/armor-poser" target="_blank" rel="noopener">here</a>.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Armor Statues Datapack (In documentation.md but not in actual.txt)
+        <article id="ArmorStatuesDatapack" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Armor Statues Datapack</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/Cfqq3Wh1" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Similar to armor poser but does not require a client side mod. It uses in game items to allow you to edit the armor stands. You can find more details <a href="https://modrinth.com/datapack/armor-statues-datapack" target="_blank" rel="noopener">here</a>.</p>
+          </div>
+        </article>
+        -->
+
+        <!-- Plugin: Better Craftables -->
+        <article id="BetterCraftables" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Better Craftables</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/BLG002oq" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>A couple changed recipes (ex. can smelt raw ore blocks). Check mod page for full info</p>
+          </div>
+        </article>
+
+        <!-- Plugin: ddeathlist -->
+        <article id="ddeathlist" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">ddeathlist</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <!-- TODO: Add project link -->
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>TODO: Add description (installed jar: <code>ddeathlist-0.1.0.jar</code>).</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Discord Integration -->
+        <article id="DiscordIntegration" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Discord Integration</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/rbJ7eS5V" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>This is what lets us have the game chat in a discord channel</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Essential Commands -->
+        <article id="EssentialCommands" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Essential Commands</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/6VdDUivB" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>All your fav commands like tpa</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Floodgate -->
+        <article id="Floodgate" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Floodgate</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/bWrNNfkb" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows bedrock players to authenticate without a Java account linked</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Forgiving Void -->
+        <article id="ForgivingVoid" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Forgiving Void</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/1vkzEZjE" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>If you fall into the void you fall out in the overworld</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Geophilic -->
+        <article id="Geophilic" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Geophilic</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/hl5OLM95" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Better terrain generation</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Geyser -->
+        <article id="Geyser" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Geyser</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/wKkoqHrH" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Lets Bedrock players play on the Java server</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Image2Map -->
+        <article id="Image2Map" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Image2Map</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/13RpG7dA" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Import pngs into the game via maps in item frames. Requires VIP</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Individual Join Messages -->
+        <article id="JoinMessages" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Individual Join Messages</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-both">SMP / CAMPUS</span>
+              <a href="https://github.com/Ilya-Nalivaiko/IndividualJoinMessages" class="plugin-link" target="_blank" rel="noopener">github</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>The Individual Join Messages plugin allows you to have a customized message when you join and leave the server.<br><br>To set a custom join message, type <code>/setjoinmessage &lt;message&gt;</code>. To set a custom leave message, type <code>/setleavemessage &lt;message&gt;</code>.<br><br>To use this plugin, you must become a VIP by donating at least  to the Minecraft Club.<br><br><em>Developed in-house by @Ilya (Cat6172).</em></p>
+          </div>
+        </article>
+
+        <!-- Plugin: Item Rename (In documentation.md but not in actual.txt)
+        <article id="ItemRename" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Item Rename</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/mCz2zJpj" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>More powerful item renaming with custom colors, bold/italic/strikethrough, fancy changing text, lore descriptions. Requires VIP</p>
+          </div>
+        </article>
+        -->
+
+        <!-- Plugin: JourneyMap -->
+        <article id="JourneyMap" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">JourneyMap</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/lfHFW1mp" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Server-side integration for players using JM on the client side for additional functionality</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Just Enough Items (JEI) -->
+        <article id="JustEnoughItemsJEI" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Just Enough Items (JEI)</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/u6dRKJwZ" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Server-side integration for players using JEI on the client side for additional functionality</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Just Mob Heads -->
+        <article id="JustMobHeads" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Just Mob Heads</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/jzTUm9hE" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Most mobs will drop a custom head. Generally, the more common the mob the lower the chance a head drops</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Just Player Heads -->
+        <article id="JustPlayerHeads" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Just Player Heads</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/YdVBZMNR" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Players drop their head when they die</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Leaves Be Gone -->
+        <article id="LeavesBeGone" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Leaves Be Gone</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/AVq17PqV" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Leaves decay faster when you chop tree</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Mini Blocks (In documentation.md but not in actual.txt)
+        <article id="MiniBlocks" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Mini Blocks</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/sqhvLNrE" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Lets you buy block textured mob heads</p>
+          </div>
+        </article>
+        -->
+
+        <!-- Plugin: Mini Blocks: Items Edition (In documentation.md but not in actual.txt)
+        <article id="MiniBlocksItemsEdition" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Mini Blocks: Items Edition</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/3tf5v4zO" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Lets you buy item textured mob heads</p>
+          </div>
+        </article>
+        -->
+
+        <!-- Plugin: PatPat [Mod & Plugin] -->
+        <article id="PatPatModPlugin" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">PatPat [Mod &amp; Plugin]</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/dw7LChq9" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for the usage of the PatPat mod on client side, which allows the user to pat mobs and other players.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Repurposed Structures - Fabric -->
+        <article id="RepurposedStructuresFabric" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Repurposed Structures - Fabric</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/muf0XoRe" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Makes existing structures have more variants in different biomes with unique block palettes.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Roughly Enough Items (REI) -->
+        <article id="RoughlyEnoughItemsREI" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Roughly Enough Items (REI)</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/nfn13YXA" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for full support of REI.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Server Sleep -->
+        <article id="ServerSleep" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Server Sleep</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/Cw8IlnGM" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Changes sleep player count to 50% by default.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Servux -->
+        <article id="Servux" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Servux</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/zQhsx8KF" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Support mod to help client side mods run.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Simple Voice Chat -->
+        <article id="SimpleVoiceChat" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Simple Voice Chat</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-both">SMP / CAMPUS</span>
+              <a href="https://modrinth.com/plugin/simple-voice-chat" class="plugin-link" target="_blank" rel="noopener">modrinth</a> <a href="https://modrinth.com/plugin/simple-voice-chat/versions?l=spigot" class="plugin-link" target="_blank" rel="noopener">client download</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>With the Simple Voice Chat plugin, you can use a built-in voice chat in Minecraft. This plugin supports proximity chat, meaning the farther you get away from other players, the quieter your voice becomes. It also has a Groups feature which is similar to a Discord voice chat, allowing you to talk with players from any distance in the game.<br><br>To use, all players who wish to talk to each other must install the mod (see client download link). Once in game, use <kbd>V</kbd> to open the main menu, and <kbd>G</kbd> to open Groups.<br><br><em>This mod is only available for Java Edition players.</em></p>
+          </div>
+        </article>
+
+        <!-- Plugin: Sit! -->
+        <article id="Sit" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Sit!</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/EsYqsGV4" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows players to sit on certain blocks.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Squaremap -->
+        <article id="Squaremap" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Squaremap</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/PFb7ZqK6" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for a website map of the server.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Styled Chat -->
+        <article id="StyledChat" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Styled Chat</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/doqSKB0e" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for a nicer visual for the chat.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Styled Nicknames -->
+        <article id="StyledNicknames" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Styled Nicknames</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/DOk6Gcdi" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows players to give themselves nicknames.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Styled Player List -->
+        <article id="StyledPlayerList" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Styled Player List</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/DQIfKUHf" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for a nicer visual for the player list.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Treasure Enchants from Villagers -->
+        <article id="TreasureEnchantsfromVillagers" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Treasure Enchants from Villagers</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/Ohl3Gtnz" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Adds rare enchantments to villager trades.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Universal Graves -->
+        <article id="UniversalGraves" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Universal Graves</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/yn9u3ypm" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Creates graves upon death so items aren't lost.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: ViaFabric -->
+        <article id="ViaFabric" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">ViaFabric</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/YlKdE5VK" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for newer client side versions to join a server on an older version.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: ViaVersion -->
+        <article id="ViaVersion" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">ViaVersion</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/P1OZGk5p" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for newer client side versions to join a server on an older version.</p>
+          </div>
+        </article>
+      </section>
+    </details>
+
+    <!-- Category: Admin Utilities -->
+    <details class="mod-category">
+      <summary class="mod-category-summary">
+        <span class="mod-category-title-group">
+          <span class="mod-category-title">Admin Utilities</span>
+          <span class="mod-category-count">18</span>
+        </span>
+        <span class="mod-category-chevron" aria-hidden="true">&#9662;</span>
+      </summary>
+
+      <!-- Table of Contents -->
+      <nav class="toc-box" aria-label="Admin Utilities Table of Contents">
+        <h2 class="toc-title">Table of Contents</h2>
+        <ul class="toc-grid">
+          <li class="toc-item"><a href="#AntiXray">AntiXray</a></li>
+          <li class="toc-item"><a href="#BanHammer">BanHammer</a></li>
+          <!-- <li class="toc-item"><a href="#BetterTellraw">BetterTellraw</a></li> -->
+          <li class="toc-item"><a href="#Carpet">Carpet</a></li>
+          <!-- <li class="toc-item"><a href="#CarpetExtra">Carpet Extra</a></li> -->
+          <li class="toc-item"><a href="#Chunky">Chunky</a></li>
+          <li class="toc-item"><a href="#ConsoleSpamFixReborn">Console Spam Fix : Reborn</a></li>
+          <li class="toc-item"><a href="#InvView">Inv View</a></li>
+          <li class="toc-item"><a href="#Ledger">Ledger</a></li>
+          <!-- <li class="toc-item"><a href="#LedgerDatabases">Ledger Databases</a></li> -->
+          <li class="toc-item"><a href="#LuckPerms">LuckPerms</a></li>
+          <li class="toc-item"><a href="#MeliusCommands">Melius Commands</a></li>
+          <li class="toc-item"><a href="#MobFilter">Mob Filter</a></li>
+          <li class="toc-item"><a href="#Multiworld">Multiworld</a></li>
+          <li class="toc-item"><a href="#NoChatReports">No Chat Reports</a></li>
+          <li class="toc-item"><a href="#NoDim">NoDim</a></li>
+          <li class="toc-item"><a href="#ServerReplay">ServerReplay</a></li>
+          <li class="toc-item"><a href="#Spark">Spark</a></li>
+          <li class="toc-item"><a href="#Vanish">Vanish</a></li>
+          <li class="toc-item"><a href="#WorldBorder">World Border</a></li>
+          <li class="toc-item"><a href="#WorldEdit">WorldEdit</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mod List -->
+      <section class="plugin-list">
+        <!-- Plugin: AntiXray -->
+        <article id="AntiXray" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">AntiXray</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/sml2FMaA" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Prevents people from xraying</p>
+          </div>
+        </article>
+
+        <!-- Plugin: BanHammer -->
+        <article id="BanHammer" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">BanHammer</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/Wpqg0ciI" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Moderation tool for temp bans, mute, etc</p>
+          </div>
+        </article>
+
+        <!-- Plugin: BetterTellraw (In documentation.md but not in actual.txt)
+        <article id="BetterTellraw" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">BetterTellraw</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/r9LhNk3j" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>custom content stuff not user facing</p>
+          </div>
+        </article>
+        -->
+
+        <!-- Plugin: Carpet -->
+        <article id="Carpet" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Carpet</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/TQTTVgYE" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>TODO: Add description.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Carpet Extra (Struck through in documentation.md and not in actual.txt)
+        <article id="CarpetExtra" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Carpet Extra</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/VX3TgwQh" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>TODO: Add description.</p>
+          </div>
+        </article>
+        -->
+
+        <!-- Plugin: Chunky -->
+        <article id="Chunky" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Chunky</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/fALzjamp" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows the server to pre-generate chunks.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Console Spam Fix : Reborn -->
+        <article id="ConsoleSpamFixReborn" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Console Spam Fix : Reborn</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/iXA8b67S" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Less log spam</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Inv View -->
+        <article id="InvView" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Inv View</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/jrDKjZP7" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Admin utility</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Ledger -->
+        <article id="Ledger" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Ledger</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/LVN9ygNV" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Admin utility that logs player interactions with the server. Allows us to easily track and undo griefing and stealing attempts, so don't do it!</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Ledger Databases (Struck through in documentation.md and not in actual.txt)
+        <article id="LedgerDatabases" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Ledger Databases</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/qo9qFPdi" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Extension for ledger that stores the data better dw about it its not even updated to 1.21.3 yet</p>
+          </div>
+        </article>
+        -->
+
+        <!-- Plugin: LuckPerms -->
+        <article id="LuckPerms" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">LuckPerms</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/Vebnzrzj" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Admin utility to control who gets to use what commands etc</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Melius Commands -->
+        <article id="MeliusCommands" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Melius Commands</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <!-- TODO: Add project link -->
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>TODO: Add description (installed jar: <code>melius-commands-2.1.3+26.3.jar</code>).</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Mob Filter -->
+        <article id="MobFilter" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Mob Filter</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/gRn1FzwR" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows changing mob spawning rules Check with execs to see what is actually changed</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Multiworld -->
+        <article id="Multiworld" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Multiworld</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/fgvoNDL1" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Admin utilities for silly things</p>
+          </div>
+        </article>
+
+        <!-- Plugin: No Chat Reports -->
+        <article id="NoChatReports" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">No Chat Reports</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <!-- TODO: Add project link -->
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>TODO: Add description (installed jar: <code>NoChatReports-FABRIC-26.3-v2.21.0.jar</code>).</p>
+          </div>
+        </article>
+
+        <!-- Plugin: NoDim -->
+        <article id="NoDim" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">NoDim</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/PL5F9WAX" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Disabled the End until enabled</p>
+          </div>
+        </article>
+
+        <!-- Plugin: ServerReplay -->
+        <article id="ServerReplay" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">ServerReplay</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <!-- TODO: Add project link -->
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>TODO: Add description (installed jar: <code>ServerReplay-3.6.0+26.3.jar</code>).</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Spark -->
+        <article id="Spark" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Spark</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/l6YH9Als" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Spark helps diagnose server issues in the server config.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Vanish -->
+        <article id="Vanish" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Vanish</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/UL4bJFDY" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for admin to hide themselves when on the server.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: World Border -->
+        <article id="WorldBorder" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">World Border</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/nN96GjON" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Adds a configurable world border to the game.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: WorldEdit -->
+        <article id="WorldEdit" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">WorldEdit</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/1u6JkXh5" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows admin to edit large portions of area in the server.</p>
+          </div>
+        </article>
+      </section>
+    </details>
+
+    <!-- Category: Optimization & Performance -->
+    <details class="mod-category">
+      <summary class="mod-category-summary">
+        <span class="mod-category-title-group">
+          <span class="mod-category-title">Optimization &amp; Performance</span>
+          <span class="mod-category-count">15</span>
+        </span>
+        <span class="mod-category-chevron" aria-hidden="true">&#9662;</span>
+      </summary>
+
+      <!-- Table of Contents -->
+      <nav class="toc-box" aria-label="Optimization &amp; Performance Table of Contents">
+        <h2 class="toc-title">Table of Contents</h2>
+        <ul class="toc-grid">
+          <li class="toc-item"><a href="#BadOptimizations">BadOptimizations</a></li>
+          <li class="toc-item"><a href="#Clumps">Clumps</a></li>
+          <li class="toc-item"><a href="#ConcurrentChunkManagementEngineFabric">Concurrent Chunk Management Engine (Fabric)</a></li>
+          <li class="toc-item"><a href="#DisablePortalChecks">Disable Portal Checks</a></li>
+          <li class="toc-item"><a href="#FerriteCore">FerriteCore</a></li>
+          <li class="toc-item"><a href="#Krypton">Krypton</a></li>
+          <li class="toc-item"><a href="#LetMeDespawn">Let Me Despawn</a></li>
+          <li class="toc-item"><a href="#Lithium">Lithium</a></li>
+          <li class="toc-item"><a href="#ModernFixmVUS">ModernFix-mVUS</a></li>
+          <!-- <li class="toc-item"><a href="#NoisiumForked">NoisiumForked</a></li> -->
+          <li class="toc-item"><a href="#NotEnoughCrashes">Not Enough Crashes</a></li>
+          <li class="toc-item"><a href="#ScalableLux">ScalableLux</a></li>
+          <li class="toc-item"><a href="#ServerCore">ServerCore</a></li>
+          <li class="toc-item"><a href="#Sodium">Sodium</a></li>
+          <li class="toc-item"><a href="#SodiumExtra">Sodium Extra</a></li>
+          <li class="toc-item"><a href="#VeryManyPlayersFabric">Very Many Players (Fabric)</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mod List -->
+      <section class="plugin-list">
+        <!-- Plugin: BadOptimizations -->
+        <article id="BadOptimizations" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">BadOptimizations</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/g96Z4WVZ" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>makes game faster</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Clumps -->
+        <article id="Clumps" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Clumps</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/Wnxd13zP" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Clumps together XP for reduced lag.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Concurrent Chunk Management Engine (Fabric) -->
+        <article id="ConcurrentChunkManagementEngineFabric" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Concurrent Chunk Management Engine (Fabric)</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/VSNURh3q" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Makes chunkloading faster</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Disable Portal Checks -->
+        <article id="DisablePortalChecks" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Disable Portal Checks</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/uOzKOGGt" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Lag reduction</p>
+          </div>
+        </article>
+
+        <!-- Plugin: FerriteCore -->
+        <article id="FerriteCore" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">FerriteCore</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/uXXizFIs" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Lag reduction</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Krypton -->
+        <article id="Krypton" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Krypton</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/fQEb0iXm" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Makes server network faster</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Let Me Despawn -->
+        <article id="LetMeDespawn" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Let Me Despawn</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/vE2FN5qn" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Changes mob despawn rules to prevent unintended buildup. Double check mod page if you are trying to keep a persistent mob!</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Lithium -->
+        <article id="Lithium" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Lithium</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/gvQqBUqZ" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Makes game faster</p>
+          </div>
+        </article>
+
+        <!-- Plugin: ModernFix-mVUS -->
+        <article id="ModernFixmVUS" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">ModernFix-mVUS</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/TjSm1wrD" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Bugfixes</p>
+          </div>
+        </article>
+
+        <!-- Plugin: NoisiumForked (Struck through in documentation.md and not in actual.txt)
+        <article id="NoisiumForked" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">NoisiumForked</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/hasdd01q" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>TODO: Add description.</p>
+          </div>
+        </article>
+        -->
+
+        <!-- Plugin: Not Enough Crashes -->
+        <article id="NotEnoughCrashes" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Not Enough Crashes</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/yM94ont6" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for the player to go back to title screen when they crash.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: ScalableLux -->
+        <article id="ScalableLux" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">ScalableLux</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/Ps1zyz6x" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Server optimization.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: ServerCore -->
+        <article id="ServerCore" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">ServerCore</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/4WWQxlQP" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Server optimization.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Sodium -->
+        <article id="Sodium" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Sodium</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/AANobbMI" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Helps increase the performance of the server.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Sodium Extra -->
+        <article id="SodiumExtra" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Sodium Extra</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/PtjYWJkn" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Gives sodium some extra settings.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Very Many Players (Fabric) -->
+        <article id="VeryManyPlayersFabric" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Very Many Players (Fabric)</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/wnEe9KBa" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Allows for better optimization when more players are on the server.</p>
+          </div>
+        </article>
+      </section>
+    </details>
+
+    <!-- Category: Libraries & APIs -->
+    <details class="mod-category">
+      <summary class="mod-category-summary">
+        <span class="mod-category-title-group">
+          <span class="mod-category-title">Libraries &amp; APIs</span>
+          <span class="mod-category-count">13</span>
+        </span>
+        <span class="mod-category-chevron" aria-hidden="true">&#9662;</span>
+      </summary>
+
+      <!-- Table of Contents -->
+      <nav class="toc-box" aria-label="Libraries &amp; APIs Table of Contents">
+        <h2 class="toc-title">Table of Contents</h2>
+        <ul class="toc-grid">
+          <li class="toc-item"><a href="#Almanac">Almanac</a></li>
+          <li class="toc-item"><a href="#ArchitecturyAPI">Architectury API</a></li>
+          <li class="toc-item"><a href="#Balm">Balm</a></li>
+          <li class="toc-item"><a href="#CardinalComponentsAPI">Cardinal Components API</a></li>
+          <li class="toc-item"><a href="#ClothConfigAPI">Cloth Config API</a></li>
+          <li class="toc-item"><a href="#Collective">Collective</a></li>
+          <li class="toc-item"><a href="#FabricAPI">Fabric API</a></li>
+          <li class="toc-item"><a href="#FabricLanguageKotlin">Fabric Language Kotlin</a></li>
+          <li class="toc-item"><a href="#ForgeConfigAPIPort">Forge Config API Port</a></li>
+          <!-- <li class="toc-item"><a href="#iCommonAPI">iCommon API</a></li> -->
+          <li class="toc-item"><a href="#MidnightLib">MidnightLib</a></li>
+          <li class="toc-item"><a href="#OtterLib">OtterLib</a></li>
+          <li class="toc-item"><a href="#Polymer">Polymer</a></li>
+          <li class="toc-item"><a href="#PuzzlesLib">Puzzles Lib</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mod List -->
+      <section class="plugin-list">
+        <!-- Plugin: Almanac -->
+        <article id="Almanac" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Almanac</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/Gi02250Z" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>A library</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Architectury API -->
+        <article id="ArchitecturyAPI" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Architectury API</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/lhGA9TYQ" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>mod api dw about it</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Balm -->
+        <article id="Balm" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Balm</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/MBAkmtvl" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>library</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Cardinal Components API -->
+        <article id="CardinalComponentsAPI" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Cardinal Components API</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/K01OU20C" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Library</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Cloth Config API -->
+        <article id="ClothConfigAPI" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Cloth Config API</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/9s6osm5g" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Configuration library</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Collective -->
+        <article id="Collective" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Collective</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/e0M1UDsY" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Library</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Fabric API -->
+        <article id="FabricAPI" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Fabric API</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/P7dR8mSH" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Library</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Fabric Language Kotlin -->
+        <article id="FabricLanguageKotlin" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Fabric Language Kotlin</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/Ha28R6CL" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Library</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Forge Config API Port -->
+        <article id="ForgeConfigAPIPort" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Forge Config API Port</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/ohNO6lps" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>API</p>
+          </div>
+        </article>
+
+        <!-- Plugin: iCommon API (In documentation.md but not in actual.txt)
+        <article id="iCommonAPI" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">iCommon API</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/SVKv1SZo" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>API</p>
+          </div>
+        </article>
+        -->
+
+        <!-- Plugin: MidnightLib -->
+        <article id="MidnightLib" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">MidnightLib</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/codAaoxh" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Library</p>
+          </div>
+        </article>
+
+        <!-- Plugin: OtterLib -->
+        <article id="OtterLib" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">OtterLib</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/zVVpzurY" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Library Mod.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Polymer -->
+        <article id="Polymer" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Polymer</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/xGdtZczs" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Library Mod.</p>
+          </div>
+        </article>
+
+        <!-- Plugin: Puzzles Lib -->
+        <article id="PuzzlesLib" class="plugin-card">
+          <header class="plugin-header">
+            <h2 class="plugin-name">Puzzles Lib</h2>
+            <div class="plugin-meta">
+              <span class="badge badge-smp">SMP</span>
+              <a href="https://modrinth.com/project/QAGBst4M" class="plugin-link" target="_blank" rel="noopener">modrinth</a>
+            </div>
+          </header>
+          <div class="plugin-content">
+            <p>Library Mod.</p>
+          </div>
+        </article>
+      </section>
+    </details>
+  </main>
+
+  <!-- Partners Section -->
+  <footer class="partners-section">
+    <div class="container">
+      <h2 class="partners-title">Our Partners</h2>
+      <div class="partners-grid">
+        <a href="https://bloom.host/" target="_blank" rel="noopener" class="partner-link" title="Bloom Host">
+          <img src="images/BloomHostLogo.png" alt="Bloom Host Logo" class="partner-logo-bloom">
+        </a>
+        <a href="https://www.2cml.org/" target="_blank" rel="noopener" class="partner-link" title="Second Collegiate Minecraft League">
+          <img src="images/2CML_Banner_Transparent-1.png" alt="2CML Logo" class="partner-logo-2cml">
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

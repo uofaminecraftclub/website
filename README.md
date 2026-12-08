@@ -11,7 +11,8 @@ This website is built with clean, semantic **HTML5**, **CSS3**, and minimal vani
 - `index.html`: Home page
 - `server-info.html`: Server hardware specs and hosting info
 - `faq.html`: Frequently Asked Questions
-- `plugins.html`: List of server plugins and commands
+- `smp_mods.html`: List of SMP server mods
+- `campus_plugins.html`: List of Campus server plugins and commands
 - `404.html`: Custom 404 error page
 - `css/style.css`: Main stylesheet with CSS variables and reusable classes
 - `js/main.js`: Mobile navigation toggle & dropdown script (~50 lines)
@@ -38,9 +39,9 @@ Then open `http://localhost:8000` in your browser.
 
 ## 🛠️ How to Edit Content (Quick Guides)
 
-### 1. Adding a New Plugin (`plugins.html`)
+### 1. Adding a New Mod or Plugin (`smp_mods.html` / `campus_plugins.html`)
 
-To add a new plugin, open `plugins.html`:
+To add a new mod or plugin, open `smp_mods.html` or `campus_plugins.html`:
 
 1. **Add to the Table of Contents** (inside `<ul class="toc-grid">`):
    ```html

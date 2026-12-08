@@ -236,7 +236,8 @@ p, li {
   transition: var(--transition);
 }
 
-.dropdown-menu a:hover {
+.dropdown-menu a:hover,
+.dropdown-menu a.active {
   background-color: rgba(255, 255, 255, 0.1);
   color: var(--color-link);
   text-decoration: none;
@@ -510,6 +511,80 @@ p, li {
   height: auto;
   border-radius: 6px;
   border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Collapsible Mod Category Sections */
+.mod-category {
+  margin-bottom: 24px;
+}
+
+.mod-category-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  list-style: none;
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--border-radius);
+  padding: 18px 24px;
+  backdrop-filter: blur(4px);
+  transition: var(--transition);
+  user-select: none;
+}
+
+.mod-category-summary::-webkit-details-marker {
+  display: none;
+}
+
+.mod-category-summary:hover {
+  border-color: rgba(255, 255, 255, 0.35);
+  background-color: rgba(0, 0, 0, 0.78);
+}
+
+.mod-category[open] > .mod-category-summary {
+  border-color: var(--color-link);
+  margin-bottom: 20px;
+}
+
+.mod-category-title-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.mod-category-title {
+  font-family: var(--font-minecraft);
+  font-size: 1.8rem;
+  color: #ffffff;
+  text-shadow: var(--pixel-shadow);
+  line-height: 1.3;
+}
+
+.mod-category-count {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-link);
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 2px 12px;
+  text-shadow: none;
+}
+
+.mod-category-chevron {
+  font-size: 1.2rem;
+  color: var(--color-text-muted);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.mod-category[open] > .mod-category-summary .mod-category-chevron {
+  transform: rotate(180deg);
+  color: var(--color-link);
 }
 
 /* --------------------------------------------------------------------------

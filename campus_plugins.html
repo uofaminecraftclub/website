@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Plugins - University of Alberta Minecraft Club</title>
-  <meta name="description" content="Plugins used within the University of Alberta Minecraft Club servers.">
-  <meta property="og:title" content="Plugins - University of Alberta Minecraft Club">
-  <meta property="og:description" content="Plugins used within the University of Alberta Minecraft Club servers.">
+  <title>Campus Plugins - University of Alberta Minecraft Club</title>
+  <meta name="description" content="Plugins used within the University of Alberta Minecraft Club Campus server.">
+  <meta property="og:title" content="Campus Plugins - University of Alberta Minecraft Club">
+  <meta property="og:description" content="Plugins used within the University of Alberta Minecraft Club Campus server.">
   <meta property="og:type" content="website">
 
   <!-- Favicon & Touch Icon -->
@@ -39,7 +39,18 @@
       <!-- Navigation Links -->
       <nav class="nav-menu" role="navigation">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="plugins.html" class="nav-link active" aria-current="page">Plugins</a>
+
+        <!-- Plugins / Mods Dropdown -->
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-toggle active" type="button" aria-haspopup="true">
+            Mods <span class="dropdown-icon">&#9662;</span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="smp_mods.html">SMP Mods</a>
+            <a href="campus_plugins.html" class="active" aria-current="page">Campus Plugins</a>
+          </div>
+        </div>
+
         <a href="server-info.html" class="nav-link">Server Info</a>
         <a href="faq.html" class="nav-link">FAQ</a>
 
@@ -80,10 +91,10 @@
 
   <!-- Main Content -->
   <main class="container">
-    <h1 class="page-title">Server Plugins</h1>
+    <h1 class="page-title">Campus Plugins</h1>
 
     <!-- Table of Contents -->
-    <nav class="toc-box" aria-label="Plugin Table of Contents">
+    <nav class="toc-box" aria-label="Campus Plugins Table of Contents">
       <h2 class="toc-title">Table of Contents</h2>
       <ul class="toc-grid">
         <li class="toc-item"><a href="#AFKPlus">AFKPlus</a></li>
@@ -98,24 +109,18 @@
         <li class="toc-item"><a href="#F3NPerm">F3+N Perm</a></li>
         <li class="toc-item"><a href="#FAVS">Fast Async Voxel Sniper</a></li>
         <li class="toc-item"><a href="#FAWE">Fast Async World Edit</a></li>
-        <li class="toc-item"><a href="#Graves">Graves</a></li>
         <li class="toc-item"><a href="#GSit">GSit</a></li>
         <li class="toc-item"><a href="#ImageMaps">ImageMaps</a></li>
         <li class="toc-item"><a href="#JoinMessages">Individual Join Messages</a></li>
         <li class="toc-item"><a href="#LightCleaner">LightCleaner</a></li>
         <li class="toc-item"><a href="#MultiVerse">MultiVerse</a></li>
-        <li class="toc-item"><a href="#NotTooExpensive">Not Too Expensive</a></li>
-        <li class="toc-item"><a href="#Parties">Parties</a></li>
-        <li class="toc-item"><a href="#PlayerStats">PlayerStats</a></li>
         <li class="toc-item"><a href="#PlayTime">PlayTime</a></li>
         <li class="toc-item"><a href="#Plot2Dynmap">Plot2Dynmap</a></li>
         <li class="toc-item"><a href="#PlotSquared">PlotSquared</a></li>
         <li class="toc-item"><a href="#Pronouns">Pronouns</a></li>
         <li class="toc-item"><a href="#SelfControl">Self Control</a></li>
-        <li class="toc-item"><a href="#SilkSpawners">SilkSpawners</a></li>
-        <li class="toc-item"><a href="#ttvChat">ttvChat</a></li>
         <li class="toc-item"><a href="#SimpleVoiceChat">Simple Voice Chat</a></li>
-        <li class="toc-item"><a href="#WikiIntegration">WikiIntegration</a></li>
+        <li class="toc-item"><a href="#ttvChat">ttvChat</a></li>
       </ul>
     </nav>
 
@@ -126,7 +131,7 @@
         <header class="plugin-header">
           <h2 class="plugin-name">AFKPlus</h2>
           <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
+            <span class="badge badge-campus">CAMPUS</span>
             <a href="https://www.spigotmc.org/resources/afk.35065/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
           </div>
         </header>
@@ -196,7 +201,7 @@
         <header class="plugin-header">
           <h2 class="plugin-name">Dynmap</h2>
           <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
+            <span class="badge badge-campus">CAMPUS</span>
             <a href="https://legacy.curseforge.com/minecraft/bukkit-plugins/dynmap" class="plugin-link" target="_blank" rel="noopener">curseforge</a>
           </div>
         </header>
@@ -231,7 +236,7 @@
         <header class="plugin-header">
           <h2 class="plugin-name">EpicRename</h2>
           <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
+            <span class="badge badge-campus">CAMPUS</span>
             <a href="https://www.spigotmc.org/resources/epicrename.4341/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
           </div>
         </header>
@@ -255,7 +260,7 @@
         <header class="plugin-header">
           <h2 class="plugin-name">EssentialsX</h2>
           <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
+            <span class="badge badge-campus">CAMPUS</span>
             <a href="https://essentialsx.net/" class="plugin-link" target="_blank" rel="noopener">official website</a>
           </div>
         </header>
@@ -306,26 +311,12 @@
         </div>
       </article>
 
-      <!-- Plugin: Graves -->
-      <article id="Graves" class="plugin-card">
-        <header class="plugin-header">
-          <h2 class="plugin-name">Graves</h2>
-          <div class="plugin-meta">
-            <span class="badge badge-smp">SMP</span>
-            <a href="https://www.spigotmc.org/resources/graves.74208/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
-          </div>
-        </header>
-        <div class="plugin-content">
-          <p>With the Graves plugin, items are stored in a gravestone that functions as a chest. You have 24 hours to get them back, and you can have a maximum of 18 graves at once. When you mine the gravestone, you are given 90% of the experience points (not levels) that you lost when you died. When you respawn after a death, you are given a compass that points to the location of your grave. Right clicking the compass gives you the number of blocks to your grave. The <code>/grave</code> command provides additional information about your graves.</p>
-        </div>
-      </article>
-
       <!-- Plugin: GSit -->
       <article id="GSit" class="plugin-card">
         <header class="plugin-header">
           <h2 class="plugin-name">GSit</h2>
           <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
+            <span class="badge badge-campus">CAMPUS</span>
             <a href="https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-plugin-1-13-1-20-4.62325/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
           </div>
         </header>
@@ -339,7 +330,7 @@
         <header class="plugin-header">
           <h2 class="plugin-name">ImageMaps</h2>
           <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
+            <span class="badge badge-campus">CAMPUS</span>
             <a href="https://www.spigotmc.org/resources/imagemaps.81851/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
           </div>
         </header>
@@ -396,65 +387,12 @@
         </div>
       </article>
 
-      <!-- Plugin: Not Too Expensive -->
-      <article id="NotTooExpensive" class="plugin-card">
-        <header class="plugin-header">
-          <h2 class="plugin-name">Not Too Expensive</h2>
-          <div class="plugin-meta">
-            <span class="badge badge-smp">SMP</span>
-            <a href="https://www.spigotmc.org/resources/not-too-expensive.86820/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
-          </div>
-        </header>
-        <div class="plugin-content">
-          <p>Removes the vanilla limit of 39 levels ("Too Expensive!") from anvils. If you have the levels, you can enchant it.</p>
-        </div>
-      </article>
-
-      <!-- Plugin: Parties -->
-      <article id="Parties" class="plugin-card">
-        <header class="plugin-header">
-          <h2 class="plugin-name">Parties</h2>
-          <div class="plugin-meta">
-            <span class="badge badge-smp">SMP</span>
-            <a href="https://www.spigotmc.org/resources/parties-an-advanced-parties-manager.3709/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
-          </div>
-        </header>
-        <div class="plugin-content">
-          <p>The Parties plugin allows you to create private chat groups for factions.</p>
-<ul>
-  <li>To create a party: <code>/party create &lt;name&gt;</code></li>
-  <li>To join a party: You must be invited by a party member with <code>/party invite &lt;username&gt;</code></li>
-  <li>To kick someone: <code>/party kick &lt;username&gt;</code></li>
-  <li>To leave a party: <code>/party leave</code></li>
-  <li>To switch between global and party chat: <code>/party chat</code></li>
-  <li>To send a single message to party chat while staying in global chat: <code>/pc &lt;message&gt;</code></li>
-  <li>To set a description: <code>/party desc &lt;description&gt;</code></li>
-  <li>To view party info: <code>/party info &lt;party&gt;</code></li>
-  <li>To list all online parties: <code>/party list</code></li>
-</ul>
-        </div>
-      </article>
-
-      <!-- Plugin: PlayerStats -->
-      <article id="PlayerStats" class="plugin-card">
-        <header class="plugin-header">
-          <h2 class="plugin-name">PlayerStats</h2>
-          <div class="plugin-meta">
-            <span class="badge badge-smp">SMP</span>
-            <a href="https://www.spigotmc.org/resources/playerstats.102347/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
-          </div>
-        </header>
-        <div class="plugin-content">
-          <p>The PlayerStats plugin allows you to view and share game statistics.<br><br>To view a statistic, type <code>/statistic &lt;statistic&gt; &lt;me / player / server / top&gt;</code>.<br><br>When typing the command, it shows (tab-completes) the list of statistics to choose from. The server option shows the total amount for everyone on the server, whereas top provides the top 10 players.<br><br><em>Note: The [share] button in chat was disabled due to a severe bug that would cause it to kick players.</em></p>
-        </div>
-      </article>
-
       <!-- Plugin: PlayTime -->
       <article id="PlayTime" class="plugin-card">
         <header class="plugin-header">
           <h2 class="plugin-name">PlayTime</h2>
           <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
+            <span class="badge badge-campus">CAMPUS</span>
             <a href="https://www.spigotmc.org/resources/playtime.26016/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
           </div>
         </header>
@@ -496,7 +434,7 @@
         <header class="plugin-header">
           <h2 class="plugin-name">Pronouns</h2>
           <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
+            <span class="badge badge-campus">CAMPUS</span>
             <a href="https://www.spigotmc.org/resources/pronouns.86199/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
           </div>
         </header>
@@ -510,7 +448,7 @@
         <header class="plugin-header">
           <h2 class="plugin-name">Self Control</h2>
           <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
+            <span class="badge badge-campus">CAMPUS</span>
             <a href="https://github.com/Ilya-Nalivaiko/SelfControl" class="plugin-link" target="_blank" rel="noopener">github</a>
           </div>
         </header>
@@ -524,34 +462,6 @@
 <p>The time is in <code>h:mma</code> format (e.g., <code>1:34pm</code>) in Mountain Standard Time. This will happen on the next instance of the given time only (will not repeat the next day).</p>
 <p><code>/banme</code> is a 1-hour temporary ban. Do not ask moderators to unban you early.</p>
 <p><em>Developed in-house by @Ilya (Cat6172).</em></p>
-        </div>
-      </article>
-
-      <!-- Plugin: SilkSpawners -->
-      <article id="SilkSpawners" class="plugin-card">
-        <header class="plugin-header">
-          <h2 class="plugin-name">SilkSpawners</h2>
-          <div class="plugin-meta">
-            <span class="badge badge-smp">SMP</span>
-            <a href="https://www.spigotmc.org/resources/silkspawners-versions-1-8-8-1-20-4.60063/" class="plugin-link" target="_blank" rel="noopener">spigotmc.org</a>
-          </div>
-        </header>
-        <div class="plugin-content">
-          <p>Spawners will drop when broken with a Silk Touch pickaxe.</p>
-        </div>
-      </article>
-
-      <!-- Plugin: ttvChat -->
-      <article id="ttvChat" class="plugin-card">
-        <header class="plugin-header">
-          <h2 class="plugin-name">ttvChat</h2>
-          <div class="plugin-meta">
-            <span class="badge badge-both">SMP / CAMPUS</span>
-            <a href="https://github.com/antoKeinanen/ttvChatPlugin" class="plugin-link" target="_blank" rel="noopener">github</a>
-          </div>
-        </header>
-        <div class="plugin-content">
-          <p>With the TTV chat plugin, you can use Twitch emotes in the Minecraft in-game chat. They function just like they do on Twitch: just type the emote name.<br><br>The full list of emotes can be found with the <code>/listemotes</code> command in-game.</p>
         </div>
       </article>
 
@@ -569,17 +479,17 @@
         </div>
       </article>
 
-      <!-- Plugin: WikiIntegration -->
-      <article id="WikiIntegration" class="plugin-card">
+      <!-- Plugin: ttvChat -->
+      <article id="ttvChat" class="plugin-card">
         <header class="plugin-header">
-          <h2 class="plugin-name">WikiIntegration</h2>
+          <h2 class="plugin-name">ttvChat</h2>
           <div class="plugin-meta">
-            <span class="badge badge-smp">SMP</span>
-            <a href="https://github.com/Ilya-Nalivaiko/Wiki_Integration" class="plugin-link" target="_blank" rel="noopener">github (currently private)</a>
+            <span class="badge badge-campus">CAMPUS</span>
+            <a href="https://github.com/antoKeinanen/ttvChatPlugin" class="plugin-link" target="_blank" rel="noopener">github</a>
           </div>
         </header>
         <div class="plugin-content">
-          <p>The Wiki Integration plugin allows you to read pages from the SMP Wiki website from within Minecraft. This is a useful tool for new players to become familiar with the history of the server.<br><br>The command is <code>/wiki &lt;topic&gt;</code>, where the topic can be any wiki page. This includes player names, locations on the server, and lore events on the server.<br><br>You can read the full wiki linked on the top bar of the website.<br><br><em>Developed in-house by @Ilya (Cat6172).</em></p>
+          <p>With the TTV chat plugin, you can use Twitch emotes in the Minecraft in-game chat. They function just like they do on Twitch: just type the emote name.<br><br>The full list of emotes can be found with the <code>/listemotes</code> command in-game.</p>
         </div>
       </article>
     </section>

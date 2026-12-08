@@ -64,4 +64,20 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // 5. Auto-expand parent <details> when navigating to an anchor inside a collapsed category
+  const openTargetDetails = () => {
+    const hash = window.location.hash;
+    if (!hash || hash.length <= 1) return;
+    const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+    if (!target) return;
+    const parentDetails = target.closest('details.mod-category');
+    if (parentDetails && !parentDetails.open) {
+      parentDetails.open = true;
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  openTargetDetails();
+  window.addEventListener('hashchange', openTargetDetails);
 });
